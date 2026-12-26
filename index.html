@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineArco — Filmes, Séries e Documentários</title>
+    <meta name="description" content="Catálogo curado de filmes, séries originais e documentários com carrossel diagonal, busca rápida e lista pessoal." />
+    <meta property="og:title" content="CineArco — Filmes, Séries e Documentários" />
+    <meta property="og:description" content="Catálogo curado de filmes, séries originais e documentários com carrossel diagonal, busca rápida e lista pessoal." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var mode = localStorage.getItem('framer_theme_mode_v1') === 'light' ? 'light' : 'dark';
+        document.documentElement.classList.toggle('dark', mode === 'dark');
+        document.documentElement.style.colorScheme = mode;
+      } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
